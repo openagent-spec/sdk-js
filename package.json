@@ -1,0 +1,44 @@
+{
+  "name": "@openagent-spec/sdk",
+  "version": "0.1.0",
+  "description": "OpenAgent SDK — Parse, validate, and work with agent.yaml manifests",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "schema"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test test/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "openagent",
+    "agent",
+    "yaml",
+    "manifest",
+    "ai",
+    "llm"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openagent-spec/sdk-js.git"
+  },
+  "homepage": "https://github.com/openagent-spec/spec",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.5.0"
+  },
+  "dependencies": {
+    "yaml": "^2.4.0"
+  }
+}
